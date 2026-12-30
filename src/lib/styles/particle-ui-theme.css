@@ -1,0 +1,50 @@
+/* Prismote UI theme tokens — Obsidian Dark / Ceramic Light. */
+:root {
+  --font-sans: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, "Cascadia Code", Menlo, Consolas, monospace;
+}
+:root,
+:root[data-pui-theme="dark"] {
+  --pui-bg:#020306;
+  --pui-surface:#080a10e0;
+  --pui-surface-elevated:#0c0f18f0;
+  --pui-surface-hover:#38f8ff14;
+  --pui-stage-bg:#04060c;
+  --pui-code-bg:#05070d;
+  --pui-chrome-bar:#0a0d16d1;
+  --pui-border:#e2f4ff17;
+  --pui-border-strong:#e2f4ff29;
+  --pui-border-hover:#38f8ff6b;
+  --pui-grid-line:#94c6ff0e;
+  --pui-text:#f8fafc;
+  --pui-text-secondary:#94a3b8;
+  --pui-text-muted:#64748b;
+  --pui-btn-bg:linear-gradient(180deg, #141824f0 0%, #080a11f7 100%);
+  --pui-input-bg:#080a11eb;
+  --pui-shadow:0 20px 50px #000000b8;
+  --pui-accent-sky:#38f8ff;
+  --pui-accent-emerald:#34f5c5;
+  --pu-font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --pu-font-mono: "JetBrains Mono", ui-monospace, Menlo, Monaco, Consolas, monospace;
+}
+:root[data-pui-theme="light"] {
+  --pui-bg:#f6f6f7;
+  --pui-surface:#ffffffeb;
+  --pui-surface-elevated:#fffffffa;
+  --pui-surface-hover:#09090b0e;
+  --pui-stage-bg:#ececef;
+  --pui-code-bg:#f4f4f6;
+  --pui-chrome-bar:#f4f4f6eb;
+  --pui-border:#09090b17;
+  --pui-border-strong:#09090b29;
+  --pui-border-hover:#09090b57;
+  --pui-grid-line:#09090b0f;
+  --pui-text:#09090b;
+  --pui-text-secondary:#52525b;
+  --pui-text-muted:#71717a;
+  --pui-btn-bg:linear-gradient(180deg, #fff 0%, #f1f1f4 100%);
+  --pui-input-bg:#fffffff5;
+  --pui-shadow:0 14px 36px #09090b1a;
+  --pui-accent-sky:#0284c7;
+  --pui-accent-emerald:#059669;
+}

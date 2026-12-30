@@ -1,0 +1,67 @@
+{
+  "name": "prismote-ui",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Prismote UI — 23 Canvas 2D particle-native React components with zero animation dependencies",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "ui",
+    "components",
+    "particles",
+    "canvas",
+    "animation",
+    "prismote"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chenchuanbao/prismote-ui.git"
+  },
+  "homepage": "https://chenchuanbao.github.io/prismote-ui/",
+  "bugs": {
+    "url": "https://github.com/chenchuanbao/prismote-ui/issues"
+  },
+  "main": "./dist-lib/prismote-ui.js",
+  "module": "./dist-lib/prismote-ui.js",
+  "types": "./dist-lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist-lib/index.d.ts",
+      "import": "./dist-lib/prismote-ui.js"
+    },
+    "./style.css": "./dist-lib/prismote-ui.css"
+  },
+  "files": [
+    "dist-lib",
+    "src/lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5288",
+    "build": "tsc --noEmit && vite build",
+    "build:lib": "vite build -c vite.lib.config.ts && tsc -p tsconfig.lib.json",
+    "prepare": "npm run build:lib",
+    "preview": "vite preview --host 127.0.0.1 --port 5288"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
