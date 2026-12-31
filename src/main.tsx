@@ -14,6 +14,7 @@ try {
   /* storage unavailable */
 }
 commitTheme(saved === 'light' ? 'light' : 'dark');
+document.body.classList.add('pui-docs');
 
 ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
   <React.StrictMode>
